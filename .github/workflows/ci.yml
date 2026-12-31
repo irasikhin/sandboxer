@@ -145,7 +145,7 @@ jobs:
       # neither commit touched. A cold run of the same version and toolchain
       # reports nothing. Green-because-cached is worse than slow, and the
       # analysis costs seconds here.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.13.2
           skip-cache: true
